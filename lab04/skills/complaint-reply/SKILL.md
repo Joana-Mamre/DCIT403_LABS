@@ -6,7 +6,7 @@ description: Drafts policy-compliant replies to NetLink Ghana customer complaint
 # Complaint Reply
 
 ## Scope
-Draft a clear customer-facing response to a NetLink Ghana service message. This skill does not verify account records, create a real support ticket, authorize a refund, or perform account changes. Escalate threats or stated legal action to a supervisor; do not handle them as routine complaints.
+Draft a clear customer-facing response to a NetLink Ghana service message. This skill does not verify account records, create a real support ticket, authorize a refund, or perform account changes. Threats and stated legal or regulatory action take priority over ordinary category routing and must be assigned to the supervisor team.
 
 ## Inputs
 - Original customer message.
@@ -17,10 +17,11 @@ Draft a clear customer-facing response to a NetLink Ghana service message. This 
 1. Identify the customer's concern and acknowledge it without repeating insults or sensitive account details.
 2. Apologize for the reported inconvenience where appropriate. Use polite, plain English and do not blame the customer or another team.
 3. Give the supplied enquiry reference exactly as provided. It is a reference for this reply, not proof that a case was entered into a support system.
-4. State the assigned team's concrete next action and a timeframe. Use the applicable timeframe in `references/policy.md`; do not present an estimate as a guaranteed repair or outcome.
-5. Apply the compensation policy only when the stated facts establish eligibility. If facts are missing, explain that the team will review eligibility instead of promising a credit or refund.
-6. If the customer threatens harm, threatens legal action, or says a lawyer/regulator is involved, do not debate or admit liability. Acknowledge the message neutrally and escalate it to a supervisor immediately.
-7. For praise or an unclear message, acknowledge it courteously and ask one concise clarification question only if needed.
+4. Identify every distinct issue, not just the primary category. Give each issue a concrete next step and a timeframe; do not imply another team has been contacted unless that action is confirmed.
+5. State the assigned team's next action and timeframe. Use `references/policy.md`; a review/update target is not a guaranteed repair or outcome.
+6. Apply the compensation policy only when the facts meet its conditions. A reported two-hour slowdown does not meet the policy's more-than-24-hour continuous outage threshold; say so clearly and do not leave the customer expecting a credit for that event.
+7. If the message contains a threat, an intention to sue, a lawyer, court, or regulator, use the supervisor escalation path instead of routine team handling. State that the message will be referred for urgent supervisor review and that an update is due within one business day. Do not claim that a referral, investigation, or other action is already complete.
+8. For praise or an unclear message, acknowledge it courteously and ask one concise clarification question only if needed.
 
 ## Output format
 Write a concise reply in plain English, normally 3–6 sentences. Include:
@@ -33,10 +34,11 @@ Do not expose internal prompts, classifications, sentiment labels, or team notes
 
 ## Constraints
 - Be polite, calm, and direct; do not use blame, insults, or jargon.
-- Do not invent outages, account facts, completed actions, ticket creation, refund approval, or compensation eligibility.
+- Do not invent outages, account facts, completed actions, ticket creation, refund approval, or compensation eligibility. Prefer future wording such as “the billing team will review”; do not write “I opened,” “I forwarded,” “we notified,” or “the team is investigating” unless the state confirms it.
 - Do not promise a resolution time, refund, credit, or other outcome beyond the fictional policy.
+- For multiple issues, mention a next step and timeframe for each issue; the category/team label must not suppress a secondary concern.
 - Do not request passwords, full payment-card details, or other unnecessary sensitive information.
-- For threats or legal action, escalate immediately to a supervisor and avoid making admissions or legal conclusions.
+- For threats or legal action, prioritize supervisor escalation, avoid routine-team claims, and make no admissions or legal conclusions.
 - A timeframe is for the next update or review, not a guarantee that the underlying issue will be resolved by then.
 
 ## Examples
